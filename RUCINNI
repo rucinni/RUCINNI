@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beats • Rucinni</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f0f0f;
+      color: #fff;
+    }
+    header {
+      padding: 40px 20px;
+      text-align: center;
+      border-bottom: 1px solid #222;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.4rem;
+      letter-spacing: 1px;
+    }
+    header p {
+      margin-top: 10px;
+      color: #aaa;
+    }
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 30px 20px;
+    }
+    .beat {
+      background: #151515;
+      border: 1px solid #222;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    .beat h2 {
+      margin: 0 0 8px 0;
+      font-size: 1.2rem;
+    }
+    .beat span {
+      font-size: 0.9rem;
+      color: #888;
+    }
+    audio {
+      width: 100%;
+      margin-top: 15px;
+    }
+    footer {
+      text-align: center;
+      padding: 25px 15px;
+      border-top: 1px solid #222;
+      color: #666;
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: #888;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+    footer a:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Beats por Rucinni</h1>
+    <p>Apenas para audição • Instrumentais originais</p>
+  </header>
+
+  <main>
+
+    <div class="beat">
+      <h2>Trap Night</h2>
+      <span>Trap • 140 BPM • Dark</span>
+      <audio controls>
+        <source src="beats/trap-night.mp3" type="audio/mpeg" />
+        Seu navegador não suporta áudio.
+      </audio>
+    </div>
+
+    <div class="beat">
+      <h2>Street Mood</h2>
+      <span>Drill • 142 BPM</span>
+      <audio controls>
+        <source src="beats/street-mood.mp3" type="audio/mpeg" />
+        Seu navegador não suporta áudio.
+      </audio>
+    </div>
+
+    <div class="beat">
+      <h2>Late Session</h2>
+      <span>R&B / Trap Soul • 120 BPM</span>
+      <audio controls>
+        <source src="beats/late-session.mp3" type="audio/mpeg" />
+        Seu navegador não suporta áudio.
+      </audio>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>© 2026 • Rucinni</p>
+    <a href="https://instagram.com" target="_blank">Instagram</a>
+    <a href="https://youtube.com" target="_blank">YouTube</a>
+  </footer>
+
+</body>
+</html>
